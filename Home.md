@@ -13,5 +13,5 @@
 
 # [P8S P1 ](https://github.com/nxdens/neko-arc-6.2/wiki/P8S-P1)
 
-# P8s P2
+# [P8s P2](https://github.com/nxdens/neko-arc-6.2/wiki/P82-P2)
 
