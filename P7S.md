@@ -65,7 +65,7 @@ War's Harvest - 1 Io + 3 Minotaurs + 2 Birds
 
 ## Death:
 
-![daeth](https://i.imgur.com/Nk17yoC.png)
+![daeth](https://cdn.discordapp.com/attachments/1007348190695133324/1037215577795723294/unknown.png)
 
 ## War:
 
